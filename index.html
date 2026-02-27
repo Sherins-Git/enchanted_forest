@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Enchanted Forest</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1 id="game-name">The Enchanted Forest</h1>
+    </header>
+    <audio id="background-music" autoplay loop>
+        <source src="audio/background-music.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+    </audio>
+    <audio id="click-sound" src="audio/click-sound.wav"></audio>
+    <main>
+        <section id="game-container">
+            <div id="game-content">
+                <!-- Intro Story Content -->
+                <div id="intro-story">
+                    <p id="game-story">Once upon a time, there was a curious and brave girl named Dora.
+                        <br><br>One misty morning, she followed a glowing butterfly into the woods near her village. The deeper she went, the more the forest changed. The trees whispered secrets, the wind shimmered with magic, and the path behind her slowly vanished into fog. <br><br>
+                        She realized she had entered the Enchanted Forest — a mysterious place that no one had ever returned from.
+                        To escape, she must answer the questions.
+                        <br>Choose wisely at every turn, and earn the favor of magical beings.
+                        <br>Every decision brings her closer to the exit… or traps her forever among the trees.
+                        <br><br>
+                        Can you help find her way out?
+                    </p>
+                    <button onclick="playClickSound(); startIntro()">Begin Your Journey</button>
+                </div>
+
+                <!-- Player Name Input -->
+                <div id="player-name" style="display: none;">
+                    <label for="playerName">Enter your name:</label>
+                    <input type="text" id="playerName" />
+                    <button onclick="playClickSound(); startGame()">Start Adventure</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <button onclick="playClickSound(); toggleMusic()">Toggle Music</button>
+        <p>&copy; 2025 The Enchanted Forest</p>
+    </footer>
+    <script type="text/javascript" src="js/script.js"></script>
+</body>
+
+</html>

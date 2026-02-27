@@ -1,0 +1,57 @@
+ html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+ body {
+      font-family: 'DM Serif Display', serif;
+      color: #fff;
+      text-align: center;
+      background-image: url('../images/background-image.jpg'); /* Path to your background image */
+      background-size: cover; /* Ensures the image covers the entire page */
+      background-repeat: no-repeat; /* Prevents the image from repeating */
+  }
+
+  #game-name {
+      font-size: 50px;
+  }
+
+  p {
+      font-size: 20px;
+  }
+
+  #game-container {
+      max-width: 600px;
+      margin: auto;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #000;
+  }
+
+  button {
+      margin: 20px;
+      padding: 10px;
+      background-color: #8bc34a;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      color: #000;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+  }
+
+  button:hover {
+      background-color: #8aed24;
+      transform: scale(1.1); /* This enlarges the button */  }
+
+  img {
+      max-width: 500px;
+      max-height: 500px;
+      border-radius: 10px;
+      margin: 16px;
+  }
